@@ -28,7 +28,7 @@ public class TaskModel {
     @Enumerated(EnumType.STRING)
     private TaskStatus status = TaskStatus.PENDIENTE;
 
-    @ManyToMany(fetch = FetchType.LAZY)
+    @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "id_user", nullable = false)
     @JsonIgnore
     private UserModel user;

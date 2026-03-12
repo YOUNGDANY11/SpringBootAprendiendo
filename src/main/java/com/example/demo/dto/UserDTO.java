@@ -14,7 +14,7 @@ public class UserDTO {
 
     @NotBlank(message = "El nombre es obligatorio")
     @Size(min = 2, max = 50)
-    private String nombre;
+    private String name;
 
     @NotBlank(message = "El correo es obligatorio")
     @Email(message = "El formato de correo es invalido")

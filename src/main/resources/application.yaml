@@ -1,8 +1,8 @@
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/crud_db
-    username: postgres
-    password: tu_password
+    url: jdbc:postgresql://localhost:5432/crud
+    username: crud
+    password: 1234
     driver-class-name: org.postgresql.Driver
 
   jpa:
